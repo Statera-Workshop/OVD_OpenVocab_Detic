@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "ov_detic_model.pth",
+      "run": "ov_detic",
+      "sha256": "db41c58c00cf057aa4d80bd684c67f1f7775740e59a5684df82e262b7f5aac7c",
+      "mb": 19.3
+    }
+  ]
+}
