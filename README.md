@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| Detic | `perception.detection` | supervised on base categories + the method's weak supervision | from_scratch detector with a frozen public CLIP, S budget | pass | 0.924 | 3 / 3 |
+| Detic | `perception.detection` | supervised on base categories + the method's weak supervision | from_scratch detector with a frozen public CLIP, S budget | pass | 0.924 | 5 / 5 |
 
 ## Method
 
@@ -29,8 +29,10 @@ Value: AP50 of the 16 novel categories.
 | 777 | `ov_detic` | 0.924 | 0.008 | 0.208 | 0.570 -> 0.027 | pass |
 | 778 | `ov_detic_s778` | 0.958 | 0.008 | 0.208 | 0.523 -> 0.027 | pass |
 | 779 | `ov_detic_s779` | 0.902 | 0.008 | 0.208 | 0.509 -> 0.028 | pass |
+| 780 | `ov_detic_s780` | 0.878 | 0.008 | 0.208 | 0.560 -> 0.029 | pass |
+| 781 | `ov_detic_s781` | 0.846 | 0.008 | 0.208 | 0.538 -> 0.027 | pass |
 
-All 3 finished seeds: mean 0.928, range 0.902 - 0.958 (failed runs included).
+All 5 finished seeds: mean 0.902, range 0.846 - 0.958 (failed runs included).
 
 ![training loss](curve.png)
 
